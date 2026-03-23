@@ -1,0 +1,79 @@
+# === Ambientes virtuais ===
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# === Ursina / assets gerados ===
+*.pyc
+*.cache
+
+# === IDEs e editores ===
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# === Sistema operacional ===
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# === Logs e temporários ===
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# === Coverage e testes ===
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# === Jupyter ===
+.ipynb_checkpoints
+*.ipynb
+
+# === Variáveis de ambiente ===
+.env
+.env.local
+.env.*.local
